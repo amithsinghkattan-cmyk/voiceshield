@@ -1,0 +1,89 @@
+{
+  "project": "voice_call",
+  "model": "voice_call_model.joblib",
+  "model_path": "C:\\Users\\Amit\\OneDrive\\Desktop\\voice_call\\trained_model\\voice_call_model.joblib",
+  "feature_count": 22,
+  "features": {
+    "aasist": 3,
+    "acoustic": 13,
+    "prosody": 6
+  },
+  "sample_rate": 16000,
+  "aasist_samples": 64600,
+  "dataset": {
+    "clean_human": 508,
+    "clean_ai": 556,
+    "microphone_human": 50,
+    "microphone_ai": 50
+  },
+  "training_data": {
+    "clean_training_samples": 744,
+    "synthetic_microphone_samples": 744,
+    "real_microphone_training_samples": 70,
+    "total_training_samples": 1558
+  },
+  "validation": {
+    "samples": 159,
+    "accuracy": 0.9119496855345912,
+    "precision": 0.948051948051948,
+    "recall": 0.8795180722891566,
+    "f1": 0.9125,
+    "confusion_matrix": [
+      [
+        72,
+        4
+      ],
+      [
+        10,
+        73
+      ]
+    ]
+  },
+  "clean_test": {
+    "samples": 161,
+    "accuracy": 0.9440993788819876,
+    "precision": 0.9518072289156626,
+    "recall": 0.9404761904761905,
+    "f1": 0.9461077844311377,
+    "confusion_matrix": [
+      [
+        73,
+        4
+      ],
+      [
+        5,
+        79
+      ]
+    ]
+  },
+  "microphone_holdout": {
+    "samples": 30,
+    "accuracy": 0.9666666666666667,
+    "precision": 0.9375,
+    "recall": 1.0,
+    "f1": 0.967741935483871,
+    "confusion_matrix": [
+      [
+        14,
+        1
+      ],
+      [
+        0,
+        15
+      ]
+    ]
+  },
+  "class_mapping": {
+    "0": "HUMAN",
+    "1": "AI/SPOOF"
+  },
+  "model_parameters": {
+    "classifier": "RandomForestClassifier",
+    "n_estimators": 500,
+    "max_depth": 12,
+    "min_samples_leaf": 2,
+    "class_weight": "balanced",
+    "random_state": 42
+  },
+  "note": "Evaluation metrics describe performance on the supplied datasets and are not guarantees of real-world performance."
+}
